@@ -7,7 +7,7 @@
 
 An interactive desktop simulator written in Python that solves and animates classical Newtonian two-body trajectories from arbitrary polar boundary conditions using a custom **4th-order Runge–Kutta (RK4)** integrator. The application supports both **conservative Keplerian orbits** (circular, elliptical, parabolic, and hyperbolic) and a **dissipative spiral-collapse regime** under linear drag, accompanied by real-time conservation diagnostics and a 14-page analytical derivation report.
 
-> **Demo Previews** *(upload your screenshots to the `figures/` folder)*
+
 >
 > ![Elliptical Orbit Simulation](figures/elliptical_orbit.png)
 > ![Spiral Collapse Simulation](figures/spiral_collapse.png)
